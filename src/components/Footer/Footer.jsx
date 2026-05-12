@@ -1,8 +1,14 @@
 import './Footer.css';
 
 // TODO: Implement the Footer component displaying copyright info.
-const Footer = () => {
-  return null;
+export default function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="footer">
+       © {currentYear} DevAnswers. All rights reservd.
+    </footer>
+  );
+  
 };
 
-export default Footer;
